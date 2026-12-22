@@ -1,119 +1,105 @@
+<!-- ============================================================ -->
+<!-- ANIMATED HEADER BANNER -->
+<!-- ============================================================ -->
 <div align="center">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,35:0F172A,70:0369A1,100:0EA5E9&height=230&section=header&text=Smrutisnigdha%20Swain&fontSize=46&fontColor=F8FAFC&fontAlignY=36&desc=AWS%20Solutions%20Architect%20(Infosys)%20%7C%20Cloud%20%2B%20Backend%20%7C%20AI%20Engineer&descSize=16&descAlignY=57&animation=fadeIn" alt="Header Banner" />
 
-<!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:238636&height=180&section=header&text=Smrutisnigdha%20Swain&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Backend%20Engineer%20%E2%80%A2%20Cloud%20%26%20Distributed%20Systems%20%E2%80%A2%20AI%20Builder&descSize=18&descAlignY=58&animation=fadeIn" width="100%" />
+<!-- Animated Typing SVG -->
+<a href="https://git.io/typing-svg"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&multiline=false&repeat=true&width=760&height=45&lines=%E2%98%81%EF%B8%8F+Architecting+Serverless+%26+Cloud-Native+Systems+on+AWS;%E2%9A%99%EF%B8%8F+Building+Resilient+Java+%2F+Spring+Boot+Microservices;%F0%9F%93%8A+Engineering+Distributed+Data+Pipelines+on+Amazon+EMR;%F0%9F%A4%96+Advancing+into+LLMs%2C+LangChain+%26+RAG+Automation" alt="Typing SVG" /> </a>
 
-<!-- Quick Links -->
-<a href="https://linkedin.com/in/smrutisnigdha-swain">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="mailto:smrutisnigdha9k@gmail.com">
-  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
-<img src="https://komarev.com/ghpvc/?username=Smruti0009&style=for-the-badge&color=238636&label=PROFILE+VIEWS" alt="Profile Views" />
-
+<!-- Social & Credential Badges -->
+<a href="https://linkedin.com/in/smrutisnigdha-swain"> <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /> </a> <a href="mailto:smrutisnigdha9k@gmail.com"> <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /> </a> <img src="https://img.shields.io/badge/AWS-Solutions_Architect_(Infosys)-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS Certified" /> <img src="https://komarev.com/ghpvc/?username=Smruti0009&style=for-the-badge&color=0284C7&label=PROFILE+VIEWS" alt="Profile Views" />
 </div>
+<!-- Animated Divider -->
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
+<!-- ============================================================ -->
+<!-- ABOUT / TERMINAL VIEW -->
+<!-- ============================================================ -->
+<img align="right" width="320" alt="Coding Animation" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif" />
+⚡ $ cat whoami.yml
 
----
+name: Smrutisnigdha Swain
+role: System Engineer @ Infosys
+domain: Enterprise Waste Management
+location: Bengaluru, Karnataka, India (Hybrid)
+certification: Infosys Certified AWS Solutions Architect
 
-### 👨‍💻 About Me
+core_focus:
+  - Serverless & Event-Driven Cloud Architecture (AWS)
+  - Scalable Backend Microservices (Java 8/11/17, Spring Boot)
+  - Distributed Big Data Pipelines (Amazon EMR, Python, Pandas)
+  - Security & Observability (IAM, CloudWatch, CloudTrail)
 
-Software Engineer at **Infosys** focused on designing resilient backend services, cloud-native architectures, and data-intensive pipelines. I enjoy turning messy distributed problems into clean, maintainable systems.
+currently_exploring:
+  - Generative AI, LangChain & RAG Pipelines
+  - High-Level & Low-Level System Design (HLD / LLD)
+  - LLM-Driven Cloud Automation
+<br clear="right"/>
+<!-- ============================================================ -->
+<!-- CLOUD ARCHITECTURE MATRIX -->
+<!-- ============================================================ -->
+☁️ Cloud Architecture & AWS Ecosystem
 
-- 🔭 **Currently building:** Scalable microservices on AWS and experimenting with **RAG & LLM-powered apps**.
-- ⚙️ **Core focus:** Java, Spring Boot, Python, serverless event-driven systems, and high-throughput data workflows.
-- 🌱 **Deepening:** JVM internals, Low-Level & High-Level System Design (LLD/HLD), and GenAI engineering.
-- 💬 **Ask me about:** REST API design, AWS Lambda/ECS, Spring Boot, or backend architecture trade-offs.
+Designing production-grade, fault-tolerant, and least-privilege cloud infrastructure for high-frequency enterprise workloads.
 
----
-
-### 🛠️ Tech Stack
-
-<div align="center">
-
-**Languages & Backend**  
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![Spring MVC](https://img.shields.io/badge/Spring_MVC-6DB33F?style=flat-square&logo=spring&logoColor=white)
-![Microservices](https://img.shields.io/badge/Microservices-0D1117?style=flat-square&logo=buffer&logoColor=white)
-
-**Cloud & DevOps**  
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![Lambda](https://img.shields.io/badge/Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white)
-![ECS](https://img.shields.io/badge/ECS-FF9900?style=flat-square&logo=amazonecs&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-
-**Databases, Data & AI**  
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white)
-![Cassandra](https://img.shields.io/badge/Cassandra-1287B1?style=flat-square&logo=apachecassandra&logoColor=white)
-![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![RAG](https://img.shields.io/badge/LLM_%26_RAG-238636?style=flat-square&logo=openai&logoColor=white)
-
-</div>
-
-> **AWS Services:** Lambda • EC2 • ECS • EMR • S3 • IAM • SQS / SNS
-
----
-
-### 🚀 Featured Engineering Work
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>📍 Serverless Geocoder API</h4>
-      <p>Event-driven geocoding service with strict request validation, JSON payload processing, async retries via SQS, and least-privilege IAM security.</p>
-      <code>Python</code> <code>AWS Lambda</code> <code>SQS</code> <code>IAM</code> <code>Postman</code>
-    </td>
-    <td width="50%" valign="top">
-      <h4>☁️ Cloud-Native Microservices</h4>
-      <p>Modular Spring Boot services with RESTful inter-service communication, automated Jenkins CI/CD pipelines, and health telemetry on AWS ECS.</p>
-      <code>Java</code> <code>Spring Boot</code> <code>ECS</code> <code>Docker</code> <code>Jenkins</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>📊 Distributed Data Pipeline</h4>
-      <p>Scalable ETL workflows processing large operational datasets—handling cleansing, normalization, and aggregation for analytics and ML pipelines.</p>
-      <code>Python</code> <code>Pandas</code> <code>Amazon EMR</code> <code>S3</code> <code>Scikit-learn</code>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🧠 Core Engineering Focus</h4>
-      <p>System Design (HLD/LLD) • Distributed Systems • Event-Driven Architecture • Database Optimization • Performance Engineering</p>
-      <code>DSA</code> <code>OOP</code> <code>JVM Internals</code> <code>GenAI</code>
-    </td>
-  </tr>
-</table>
-
----
-
-### 📈 GitHub Activity
+<table> <tr> <td width="33%" valign="top"> <h4 align="center">⚙️ Compute & Serverless</h4> <ul> <li><b>AWS Lambda</b> — Event-driven APIs & geocoding</li> <li><b>Amazon ECS</b> — Containerized microservices</li> <li><b>Amazon EC2</b> — Scalable application hosting</li> <li><b>Amazon EMR</b> — Distributed batch ETL</li> </ul> </td> <td width="33%" valign="top"> <h4 align="center">📨 Integration & Storage</h4> <ul> <li><b>Amazon SQS</b> — Async retries & decoupling</li> <li><b>Amazon SNS</b> — Pub/sub event fan-out</li> <li><b>Amazon S3</b> — Data lake & artifact storage</li> <li><b>JSON Pipelines</b> — Schema validation & routing</li> </ul> </td> <td width="33%" valign="top"> <h4 align="center">🛡️ Security & Observability</h4> <ul> <li><b>AWS IAM</b> — Least-privilege execution policies</li> <li><b>CloudWatch</b> — Telemetry, logs & alerting</li> <li><b>CloudTrail</b> — Audit & compliance tracking</li> <li><b>App Security</b> — JWT, OAuth 2.0, RBAC, 2FA</li> </ul> </td> </tr> </table>
+<!-- ============================================================ -->
+<!-- TECH STACK (SKILL ICONS) -->
+<!-- ============================================================ -->
+🛠️ Technical Arsenal
 
 <div align="center">
+Languages & Backend
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=Smruti0009&show_icons=true&theme=transparent&title_color=238636&icon_color=238636&text_color=8B949E&hide_border=true&rank_icon=github" alt="GitHub Stats" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Smruti0009&layout=compact&theme=transparent&title_color=238636&text_color=8B949E&hide_border=true" alt="Top Languages" />
+<img src="https://skillicons.dev/icons?i=java,python,js,spring,hibernate,maven&theme=dark" alt="Backend Stack" />
 
-<br/>
+Cloud, DevOps & Containers
 
-<img src="https://streak-stats.demolab.com?user=Smruti0009&theme=transparent&ring=238636&fire=238636&currStreakLabel=238636&sideLabels=8B949E&dates=8B949E&currStreakNum=8B949E&sideNums=8B949E&hide_border=true" alt="GitHub Streak" />
+<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,jenkins,git,github,linux,postman&theme=dark" alt="Cloud & DevOps Stack" />
+
+Databases & Messaging
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,cassandra,redis,kafka&theme=dark" alt="Databases & Messaging" />
+
+Oracle Spring Cloud Spring Security JUnit 5 Apache Airflow Pandas Scikit-learn LangChain LLM & RAG
 
 </div>
+<!-- ============================================================ -->
+<!-- SYSTEM FLOW DIAGRAM -->
+<!-- ============================================================ -->
+🏗️ Serverless Geocoding Flow (Architecture Highlight)
 
----
+  [ Client / Dispatch ] ──► [ AWS Lambda (Python) ] ──► [ JSON Schema Validation ]
+                                     │                              │
+                                     ▼                              ▼
+                            [ IAM Least-Privilege ]      [ Amazon SQS / SNS ]
+                                     │                              │
+                                     ▼                              ▼
+                       [ CloudWatch / CloudTrail ]     [ Downstream Logistics ]
+<!-- ============================================================ -->
+<!-- PROJECTS & EXPERIENCE -->
+<!-- ============================================================ -->
+🚀 Production Engineering & Key Projects
+
+<table> <tr> <td width="50%" valign="top"> <h4>📍 Serverless Geocoder API & Integration Engine</h4> <p>Architected a production-grade event-driven geocoding microservice on AWS Lambda to resolve raw location data into standardized routing metadata for enterprise waste management logistics.</p> <ul> <li>Complex JSON payload transformations & schema validation</li> <li>Async retries & fan-out via <b>SQS / SNS</b></li> <li>Least-privilege <b>IAM</b> roles & automated <b>Postman</b> suites</li> </ul> <code>AWS Lambda</code> <code>Python</code> <code>SQS</code> <code>SNS</code> <code>IAM</code> <code>Postman</code> </td> <td width="50%" valign="top"> <h4>☁️ Cloud-Native Microservices & Jenkins CI/CD</h4> <p>Modular Java & Spring Boot microservices deployed across Amazon ECS and EC2 with automated build, test, and deployment workflows.</p> <ul> <li>Multi-stage <b>Jenkins CI/CD</b> pipelines integrated with Git</li> <li>RESTful inter-service communication & Spring Cloud</li> <li>Proactive telemetry & alerting via <b>CloudWatch</b></li> </ul> <code>Java</code> <code>Spring Boot</code> <code>ECS</code> <code>EC2</code> <code>Docker</code> <code>Jenkins</code> </td> </tr> <tr> <td width="50%" valign="top"> <h4>📊 Distributed Data & ML Analytics Pipeline</h4> <p>Scalable batch ETL workflows on Amazon EMR cleansing, normalizing, and aggregating large operational datasets stored in S3 for analytics and downstream ML workflows.</p> <ul> <li>High-throughput batch processing with <b>Python & Pandas</b></li> <li>Feature engineering & model evaluation pipelines</li> <li>Secure IAM-scoped access to <b>S3</b> data buckets</li> </ul> <code>Amazon EMR</code> <code>S3</code> <code>Python</code> <code>Pandas</code> <code>Scikit-learn</code> </td> <td width="50%" valign="top"> <h4>💼 Experience, Education & Certifications</h4> <ul> <li><b>Infosys</b> — System Engineer <i>(Nov 2024 – Present)</i></li> <li><b>IBM SkillsBuild</b> — AI Intern <i>(Dec 2022 – Feb 2023)</i></li> <li><b>EduSkills & AWS Academy</b> — AI-ML Virtual Intern <i>(2022)</i></li> <li><b>Infosys Certified AWS Solutions Architect</b> <i>(Active)</i></li> <li><b>MCA</b> — Biju Patnaik University of Technology, Odisha</li> </ul> <code>HLD / LLD</code> <code>DSA</code> <code>Event-Driven</code> <code>GenAI</code> </td> </tr> </table>
+<!-- Animated Divider -->
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
+<!-- ============================================================ -->
+<!-- GITHUB TELEMETRY -->
+<!-- ============================================================ -->
+📈 GitHub Telemetry & Contributions
 
 <div align="center">
-  <sub><i>"Great software is built through thoughtful engineering."</i></sub>
-  <br/><br/>
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:238636,50:161B22,100:0D1117&height=90&section=footer" width="100%" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Smruti0009&show_icons=true&theme=transparent&title_color=38BDF8&icon_color=0284C7&text_color=94A3B8&hide_border=true&rank_icon=github" alt="GitHub Stats" /> <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Smruti0009&layout=compact&theme=transparent&title_color=38BDF8&text_color=94A3B8&hide_border=true" alt="Top Languages" />
+
+<img src="https://streak-stats.demolab.com?user=Smruti0009&theme=transparent&ring=0284C7&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=94A3B8&dates=94A3B8&currStreakNum=94A3B8&sideNums=94A3B8&hide_border=true" alt="GitHub Streak" />
+
+
+
+<!-- Animated Contribution Activity Graph -->
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Smruti0009&bg_color=0D1117&color=38BDF8&line=0284C7&point=F8FAFC&area=true&area_color=0EA5E9&hide_border=true" alt="Contribution Graph" />
 </div>
+<!-- ============================================================ -->
+<!-- ANIMATED FOOTER -->
+<!-- ============================================================ -->
+<div align="center"> <br/> <sub><i>"Great software is built through thoughtful engineering and resilient architecture."</i></sub> <br/><br/> <a href="https://linkedin.com/in/smrutisnigdha-swain"><b>LinkedIn</b></a> • <a href="mailto:smrutisnigdha9k@gmail.com"><b>smrutisnigdha9k@gmail.com</b></a> <br/><br/> <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,35:0369A1,70:0F172A,100:020617&height=105&section=footer" alt="Footer Banner" /> </div>
